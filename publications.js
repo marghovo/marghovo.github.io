@@ -18,6 +18,31 @@
    ============================================================ */
 window.PUBLICATIONS = /* SYNC-JSON-START */ [
   {
+    "id": "vasu2026fsvae",
+    "arxivId": "2612.02680",
+    "title": "Frequency-Steered VAEs: Restoring Fine Details in Low-Resolution Latents",
+    "authors": [
+      "Manushree Vasu",
+      "Vicky Kalogeiton",
+      "Hovhannes Margaryan",
+      "Dahye Kim",
+      "Deepti Ghadiyaram"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "pages": "",
+    "links": {
+      "website": "https://manushree635.github.io/fs-vae/",
+      "paper": "https://arxiv.org/pdf/2612.02680",
+      "code": ""
+    },
+    "abstract": "Latent diffusion models (LDM) rely on VAEs to compress visual inputs for computational efficiency, which is particularly consequential for very high resolution visual inputs. Through an in-depth interpretability analysis, we show that this compression disproportionately degrades high-frequency information at lower spatial resolutions, discarding fine details such as facial features or text patterns. Building on this insight, we propose a cross-resolution finetuning framework we call FS-VAE that uses a higher-resolution VAE as a teacher to supervise its lower-resolution counterpart, recovering lost frequency information via a band-wise steerable-pyramid objective. FS-VAE enables richer reconstruction from low-resolution latents without expanding channel dimensions, reference encoders, external models, or retraining downstream diffusion architectures. Furthermore, we analyze the impact of distinct loss objectives on reconstruction quality and demonstrate our approach’s generalizability across diverse image and video VAEs. By preserving the original architecture and latent dimensionality, FS-VAE acts as an efficient, plug-and-play replacement for existing LDM pipelines.",
+    "bibtex": "@misc{vasu2026frequencysteeredvaesrestoringfine,\n  title         = {Frequency-Steered VAEs: Restoring Fine Details in Low-Resolution Latents},\n  author        = {Manushree Vasu and Vicky Kalogeiton and Hovhannes Margaryan and Dahye Kim and Deepti Ghadiyaram},\n  year          = {2026},\n  eprint        = {2612.02680},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2612.02680}\n}",
+    "highlight": true,
+    "hidden": false,
+    "order": 1
+  },
+  {
     "id": "margaryan2026aredit",
     "title": "AR-Edit: Training-Free Autoregressive Video Editing without Inversion",
     "authors": [
@@ -38,7 +63,7 @@ window.PUBLICATIONS = /* SYNC-JSON-START */ [
     "bibtex": "@misc{margaryan2026aredittrainingfreeautoregressivevideo,\n  title         = {AR-Edit: Training-Free Autoregressive Video Editing without Inversion},\n  author        = {Hovhannes Margaryan and Quentin Bammey and Christian Sandor and Vicky Kalogeiton},\n  year          = {2026},\n  eprint        = {2611.09795},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2611.09795}\n}",
     "highlight": true,
     "hidden": false,
-    "order": 1,
+    "order": 2,
     "arxivId": "2611.09795"
   },
   {
@@ -62,7 +87,7 @@ window.PUBLICATIONS = /* SYNC-JSON-START */ [
     "bibtex": "@inproceedings{margaryan2026flowc2s,\n  author    = {Margaryan, Hovhannes and Bammey, Quentin and Sandor, Christian},\n  title     = {FlowC2S: Flowing from Current to Succeeding Frames for Fast and Memory-Efficient Video Continuation},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},\n  month     = {June},\n  year      = {2026},\n  pages     = {3861-3872}\n}",
     "highlight": true,
     "hidden": false,
-    "order": 2
+    "order": 3
   },
   {
     "id": "margaryan2025peo",
@@ -85,7 +110,7 @@ window.PUBLICATIONS = /* SYNC-JSON-START */ [
     "bibtex": "@misc{margaryan2025peotrainingfreeaestheticquality,\n  title         = {PEO: Training-Free Aesthetic Quality Enhancement in Pre-Trained Text-to-Image Diffusion Models with Prompt Embedding Optimization},\n  author        = {Hovhannes Margaryan and Bo Wan and Tinne Tuytelaars},\n  year          = {2025},\n  eprint        = {2510.02599},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2510.02599}\n}",
     "highlight": true,
     "hidden": false,
-    "order": 3
+    "order": 4
   },
   {
     "id": "margaryan2024dgbd",
@@ -107,6 +132,6 @@ window.PUBLICATIONS = /* SYNC-JSON-START */ [
     "bibtex": "@InProceedings{Margaryan_2024_CVPR,\n  author    = {Margaryan, Hovhannes and Hayrapetyan, Daniil and Cong, Wenyan and Wang, Zhangyang and Shi, Humphrey},\n  title     = {DGBD: Depth Guided Branched Diffusion for Comprehensive Controllability in Multi-View Generation},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},\n  month     = {June},\n  year      = {2024},\n  pages     = {747-756}\n}",
     "highlight": true,
     "hidden": false,
-    "order": 4
+    "order": 5
   }
 ] /* SYNC-JSON-END */;
